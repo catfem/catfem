@@ -42,7 +42,6 @@ I'm always down for collaborating on:
 - My apps degrade gracefully under stress because life's unpredictable :shrug:
 - I make AI services fail without crashing the whole application (because we're professionals here) :w:
 
-**pronouns:** she/her :purple_heart:
 
 **currently reading:** Everything about neural networks and their practical web applications :eyes:
 
